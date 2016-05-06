@@ -1,0 +1,3 @@
+Você já pensou por um momento que a plataforma Wordpress pode não ser tão boa nos dias de hoje em questões de SEO e de Rankings nas buscas?
+Hoje em dia existem diversos plugins que prometem fazer tudo sozinho e de forma automatizada o trabalho de <a href="http://www.bestseo.com.br/seo.htm">Best SEO</a> para seu site, mas será que o Google entende o trabalho desses plugins de forma correta? A grande maioria dos plugins do Wordpress são scripts de código que às vezes podem atrapalhar o entendimento do robô de buscavvv prejudicando o posicionamento do seu site.
+Diante de problemas como esse vamos falar um pouco sobre alguns fatores de SEO que impactam diretamente no posicionamento do seu site e podem estar seriamente vinculados ao Wordpress sem que você saiba disso.
